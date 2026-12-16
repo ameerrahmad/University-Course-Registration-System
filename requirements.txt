@@ -1,0 +1,9 @@
+# University Course Registration System — dependencies
+#
+# The whole project uses only the Python 3 standard library:
+#   tkinter      (GUI)          — ships with the official Windows Python installer
+#   sqlite3      (database)     — ships with Python
+#   threading    (concurrency) — ships with Python
+#
+# Nothing to install. If python -c "import tkinter" ever fails, re-run the
+# Python installer and enable "tcl/tk and IDLE" in Optional Features.

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# SQLite database (auto-created; not committed so the repo starts clean)
+database/registration.db
+
+# BMP captures (converted to PNG; keep the PNGs)
+assets/*.bmp
+
+# DOCX build helper output (the DOCX itself is committed for the report)
+# If you prefer to exclude the binary, uncomment the next line:
+# REPORT.docx
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
